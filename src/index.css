@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-vibes {
+  font-family: 'Great Vibes', cursive;
+}
